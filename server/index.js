@@ -1,9 +1,11 @@
-console.log('SUPABASE_URL:', process.env.SUPABASE_URL)
-console.log('KEY starts with:', process.env.SUPABASE_SERVICE_KEY?.slice(0, 20))
+require('dotenv').config()
 const express = require('express')
 const cors = require('cors')
 const morgan = require('morgan')
-require('dotenv').config()
+
+
+console.log('SUPABASE_URL:', process.env.SUPABASE_URL)
+console.log('KEY starts with:', process.env.SUPABASE_SERVICE_KEY?.slice(0, 20))
 
 const roadmapRoutes = require('./routes/roadmaps')
 const quizRoutes    = require('./routes/quizzes')
