@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-navy-800 text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-navy-700 active:scale-95 transition-all duration-150 disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply bg-white text-gray-700 border border-gray-200 px-4 py-2 rounded-lg text-sm
+           hover:bg-gray-50 active:scale-95 transition-all duration-150;
+  }
+  .card {
+    @apply bg-white border border-gray-200 rounded-xl p-5;
+  }
+  .input {
+    @apply w-full border border-gray-200 rounded-lg px-3 py-2 text-sm
+           focus:outline-none focus:ring-2 focus:ring-navy-700 focus:border-transparent;
+  }
+  .tag {
+    @apply inline-block text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+  .tag-blue  { @apply bg-blue-50   text-blue-700; }
+  .tag-green { @apply bg-green-50  text-green-700; }
+  .tag-red   { @apply bg-red-50    text-red-700; }
+  .tag-amber { @apply bg-amber-50  text-amber-700; }
+}
